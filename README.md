@@ -1,5 +1,7 @@
 # Magnet Mapping Analysis
 
+12/9/26 Added initial draft of comparison of analysis methods, Methods1.ipynb.
+
 UPDATE 4/1/26
 
 Updated analyses of the upstream and downstream center line data from the earlier maps emailed by Roshan. These are in UpstreamCenterMap11_20_26 and DownstreamCenterMap11_20_26 notebooks. While the upstream data look very nice and can almost certainly be well fit by a model with fixed probe mis-alignment, the downstream data have some issues, especially with the region round position 370 and above.
