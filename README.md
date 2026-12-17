@@ -1,6 +1,6 @@
 # Magnet Mapping Analysis
 
-12/17/26 Add search for an offset of the sensor array from the rotation axis. Test is done at inmost end of downstream data where Gordon says transverse gradients are greatest. Sought evidence for a component varying with angle twice as fast as the actual transverse field but found no evidence. Is a tiny (1 mT) component varying three times as fast that I cannot explain.
+12/17/26 Add search for an offset of the sensor array from the rotation axis. Test is done at inmost end of downstream data where Gordon says transverse gradients are greatest. Sought evidence for a component varying with angle twice as fast as the actual transverse field but found no evidence. Is a tiny (1 mT in Bu, 4 mT in Bv) component varying three times as fast that I cannot explain. Data are in the poorly named DownstreamCenter11_20_26-w86.ipynb notebook.
 
 12/9/26 Added initial draft of comparison of analysis methods, Methods1.ipynb.
 
